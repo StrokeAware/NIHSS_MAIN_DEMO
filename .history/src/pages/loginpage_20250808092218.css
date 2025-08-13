@@ -1,0 +1,21 @@
+.header-login{
+    color: #20B2AA;
+    font-size: 4vw;
+    font-weight: bold;
+    justify-self: center;
+    margin-bottom: 3vw;
+}
+.input-user{
+    display: flex;
+    width: 50%;
+    background-color: blue;
+    flex-direction: column;
+    justify-self: center;
+}
+.input-user{
+    display: flex;
+    width: 50%;
+    background-color: blue;
+    flex-direction: column;
+    justify-self: center;
+}

@@ -1,0 +1,26 @@
+
+.header-login{
+    color: #20B2AA;
+    font-size: 4vw;
+    font-weight: bold;
+    justify-self: center;
+    margin-bottom: 3vw;
+
+}
+
+.kuy49{
+    
+}
+
+.kuy56{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 550px;
+    height: 50px;
+    background: #fff;
+    border-radius: 50px;
+    border: 0.5px solid #0f6282;
+    z-index: 10;
+    padding-left: 15px;
+}

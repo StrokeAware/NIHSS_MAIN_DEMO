@@ -1,0 +1,44 @@
+
+.header-login{
+    color: #20B2AA;
+    font-size: 4vw;
+    font-weight: bold;
+    justify-self: center;
+    margin-bottom: 3vw;
+
+}
+
+.kuy49{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    
+}
+
+.kuy56{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 550px;
+    height: 50px;
+    background: #fff;
+    border-radius: 50px;
+    border: 0.1vw solid MediumAquamarine;
+    z-index: 10;
+    padding-left: 15px;
+}
+.kuy56::placeholder{
+    font-size: 1vw;
+    color: #ddd;
+}
+.kuy-button{
+    padding: 1vw 2vw;
+    border-radius: 50px;
+    border: none;
+    background-color: #20B2AA;
+    font-size: 2vw;
+    color: #000;
+    font-weight: bold;
+    justify-self: ;
+}
